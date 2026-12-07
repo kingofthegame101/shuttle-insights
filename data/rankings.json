@@ -1,9 +1,17 @@
 {
-  "lastUpdated": "2026-11-30T20:52:40.502Z",
+  "lastUpdated": "2026-12-07T21:27:59.040Z",
   "source": "Wikipedia BWF World Ranking",
   "rankings": [
     {
       "rank": 1,
+      "name": "Thailand",
+      "country": "Steady",
+      "countryCode": "STE",
+      "points": 91585,
+      "change": 0
+    },
+    {
+      "rank": 2,
       "name": "France",
       "country": "Steady",
       "countryCode": "STE",
@@ -11,19 +19,11 @@
       "change": 0
     },
     {
-      "rank": 2,
-      "name": "Thailand",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 89465,
-      "change": 0
-    },
-    {
       "rank": 3,
       "name": "Denmark",
       "country": "Steady",
       "countryCode": "STE",
-      "points": 85525,
+      "points": 88305,
       "change": 0
     },
     {
@@ -61,16 +61,16 @@
     {
       "rank": 8,
       "name": "Indonesia",
-      "country": "Increase",
-      "countryCode": "INC",
+      "country": "Steady",
+      "countryCode": "STE",
       "points": 78631,
       "change": 0
     },
     {
       "rank": 9,
       "name": "Japan",
-      "country": "Decrease",
-      "countryCode": "DEC",
+      "country": "Steady",
+      "countryCode": "STE",
       "points": 75590,
       "change": 0
     },
@@ -79,7 +79,7 @@
       "name": "Indonesia",
       "country": "Steady",
       "countryCode": "STE",
-      "points": 73699,
+      "points": 74069,
       "change": 0
     }
   ]
