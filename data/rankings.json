@@ -1,61 +1,61 @@
 {
-  "lastUpdated": "2026-12-07T21:27:59.040Z",
+  "lastUpdated": "2026-12-21T17:38:25.783Z",
   "source": "Wikipedia BWF World Ranking",
   "rankings": [
     {
       "rank": 1,
-      "name": "Thailand",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 91585,
+      "name": "Denmark",
+      "country": "Increase",
+      "countryCode": "INC",
+      "points": 93405,
       "change": 0
     },
     {
       "rank": 2,
-      "name": "France",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 89932,
+      "name": "Thailand",
+      "country": "Decrease",
+      "countryCode": "DEC",
+      "points": 90845,
       "change": 0
     },
     {
       "rank": 3,
-      "name": "Denmark",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 88305,
+      "name": "Canada",
+      "country": "Increase",
+      "countryCode": "INC",
+      "points": 87145,
       "change": 0
     },
     {
       "rank": 4,
-      "name": "Canada",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 84245,
+      "name": "France",
+      "country": "Increase",
+      "countryCode": "INC",
+      "points": 85045,
       "change": 0
     },
     {
       "rank": 5,
-      "name": "Chinese Taipei",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 82230,
+      "name": "France",
+      "country": "Decrease",
+      "countryCode": "DEC",
+      "points": 84432,
       "change": 0
     },
     {
       "rank": 6,
-      "name": "France",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 81565,
+      "name": "Chinese Taipei",
+      "country": "Decrease",
+      "countryCode": "DEC",
+      "points": 83330,
       "change": 0
     },
     {
       "rank": 7,
-      "name": "China",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 79525,
+      "name": "Indonesia",
+      "country": "Increase",
+      "countryCode": "INC",
+      "points": 80019,
       "change": 0
     },
     {
@@ -63,23 +63,23 @@
       "name": "Indonesia",
       "country": "Steady",
       "countryCode": "STE",
-      "points": 78631,
+      "points": 75871,
       "change": 0
     },
     {
       "rank": 9,
-      "name": "Japan",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 75590,
+      "name": "India",
+      "country": "Increase",
+      "countryCode": "INC",
+      "points": 75083,
       "change": 0
     },
     {
       "rank": 10,
-      "name": "Indonesia",
-      "country": "Steady",
-      "countryCode": "STE",
-      "points": 74069,
+      "name": "Japan",
+      "country": "Decrease",
+      "countryCode": "DEC",
+      "points": 70990,
       "change": 0
     }
   ]
